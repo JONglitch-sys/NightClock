@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ночные часы</string>
+
+    <string name="menu_title">Настройки</string>
+    <string name="menu_gps">Определять по GPS</string>
+    <string name="menu_manual">Указать город вручную</string>
+    <string name="menu_dim_on">Включить затемнение экрана</string>
+    <string name="menu_dim_off">Выключить затемнение экрана</string>
+    <string name="menu_refresh">Обновить погоду</string>
+    <string name="menu_btn_desc">Настройки</string>
+
+    <string name="city_hint">Город, например: Ангарск</string>
+    <string name="find">Найти</string>
+    <string name="cancel">Отмена</string>
+    <string name="choose_place">Выберите место</string>
+    <string name="searching">Поиск…</string>
+    <string name="not_found">Ничего не найдено</string>
+    <string name="search_failed">Не удалось выполнить поиск. Проверьте интернет.</string>
+
+    <string name="locating">Определяем местоположение…</string>
+    <string name="no_permission">Нет доступа к местоположению. Нажмите ⋮ и укажите город вручную.</string>
+    <string name="gps_off">Геолокация выключена. Включите GPS или укажите город вручную (⋮).</string>
+    <string name="gps_failed">Не удалось определить местоположение. Нажмите ⋮ и укажите город вручную.</string>
+
+    <string name="loading_weather">Загрузка погоды…</string>
+    <string name="no_data">Нет данных о погоде</string>
+    <string name="updated">обновлено %1$s</string>
+    <string name="offline">нет связи</string>
+
+    <string name="label_feels">Ощущается как</string>
+    <string name="label_humidity">Влажность</string>
+    <string name="label_wind">Ветер</string>
+    <string name="label_precip">Осадки</string>
+</resources>
